@@ -1,6 +1,4 @@
 ## User Guide
-▶ [Contents](https://github.com/STEMLab/InEditor/wiki/Content)
-
 ▶ [Introduction](https://github.com/STEMLab/InEditor/wiki)
 <details>
   <summary>Basic Usage</summary>
