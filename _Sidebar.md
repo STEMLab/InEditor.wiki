@@ -5,7 +5,8 @@
   
    * [Enviroment setting](https://github.com/STEMLab/InEditor/wiki/2-1.-Enviroment-Setting)
    * [Basic UI](https://github.com/STEMLab/InEditor/wiki/2-2.-Basic-UI)
-   * [Create, Modify and Delete an object](https://github.com/STEMLab/InEditor/wiki)
+   * [Create object](https://github.com/STEMLab/InEditor/wiki)
+   * [Modifiy and delete object](https://github.com/STEMLab/InEditor/wiki)
    * [Get 3D View and IndoorGML file](https://github.com/STEMLab/InEditor/wiki)
 </details>
 <details>
