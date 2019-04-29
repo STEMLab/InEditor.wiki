@@ -7,7 +7,7 @@
    * [Create object](https://github.com/STEMLab/InEditor/wiki/2-3.-Create-object)
    * [Modify and Delete an object](https://github.com/STEMLab/InEditor/wiki/2-4.-Modifiy-and-delete-object)
    * [Export](https://github.com/STEMLab/InEditor/wiki/2-5.-Export)
-3. Use Cases
+3. Case By Case
    * Thick  vs Thin Model
    * escalators/staires/elevators
    * multi-layer space model
