@@ -7,7 +7,7 @@
    * [Basic UI](https://github.com/STEMLab/InEditor/wiki/2-2.-Basic-UI)
    * [Create object](https://github.com/STEMLab/InEditor/wiki/2-3.-Create-object)
    * [Modifiy and delete object](https://github.com/STEMLab/InEditor/wiki/2-4.-Modifiy-and-delete-object)
-   * [Get 3D View and IndoorGML file](https://github.com/STEMLab/InEditor/wiki)
+   * [Export](https://github.com/STEMLab/InEditor/wiki/2-5.-Export)
 </details>
 <details>
   <summary>Use Cases</summary>
