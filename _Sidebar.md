@@ -1,9 +1,9 @@
 ## User Guide
-▶ [Introduction](https://github.com/STEMLab/InEditor/wiki/1. Introduction)
+▶ [Introduction](https://github.com/STEMLab/InEditor/wiki/1.Introduction)
 <details>
   <summary>Basic Usage</summary>
   
-   * [Enviroment setting](https://github.com/STEMLab/InEditor/wiki/2-1. Enviroment setting)
+   * [Enviroment setting](https://github.com/STEMLab/InEditor/wiki/2-1.EnviromentSetting)
    * [Basic Usage](https://github.com/STEMLab/InEditor/wiki)
    * [Create, Modify and Delete an object](https://github.com/STEMLab/InEditor/wiki)
    * [Get 3D View and IndoorGML file](https://github.com/STEMLab/InEditor/wiki)
