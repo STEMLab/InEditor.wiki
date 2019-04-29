@@ -4,7 +4,7 @@
   <summary>Basic Usage</summary>
   
    * [Enviroment setting](hhttps://github.com/STEMLab/InEditor/wiki/2-1.-Enviroment-Setting)
-   * [Basic Usage](https://github.com/STEMLab/InEditor/wiki)
+   * [Basic UI](https://github.com/STEMLab/InEditor/wiki/2-2.-Basic-UI)
    * [Create, Modify and Delete an object](https://github.com/STEMLab/InEditor/wiki)
    * [Get 3D View and IndoorGML file](https://github.com/STEMLab/InEditor/wiki)
 </details>
