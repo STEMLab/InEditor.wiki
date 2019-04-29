@@ -6,7 +6,7 @@
    * [Basic Usage](https://github.com/STEMLab/InEditor/wiki/2-2.-Basic-UI)
    * [Create object](https://github.com/STEMLab/InEditor/wiki/2-3.-Create-object)
    * [Modify and Delete an object](https://github.com/STEMLab/InEditor/wiki/2-4.-Modifiy-and-delete-object)
-   * Get 3D View and IndoorGML file
+   * Export
 3. Use Cases
    * Thick  vs Thin Model
    * escalators/staires/elevators
