@@ -1,5 +1,5 @@
 ## User Guide
-▶ [Contents](https://github.com/STEMLab/InEditor/wiki)
+▶ [Contents](https://github.com/STEMLab/InEditor/wiki/Content)
 
 ▶ [Introduction](https://github.com/STEMLab/InEditor/wiki)
 <details>
