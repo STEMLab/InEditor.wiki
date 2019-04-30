@@ -11,9 +11,7 @@
    * Thick  vs Thin Model
    * escalators/staires/elevators
    * multi-layer space model
-4. Example - TBD
-   * Basic two story house
-   * 5-storey building with various moving methods
+
 
 <br>
 <br>
