@@ -12,10 +12,4 @@
 
 ▶ [Case By Case](https://github.com/STEMLab/InEditor/wiki/3.-Case-By-Case)
 
-<details>
-  <summary>Example</summary>
-  
-  * [Basic two story house](https://github.com/STEMLab/InEditor/wiki)
-  * [5-storey building with various moving methods](https://github.com/STEMLab/InEditor/wiki)
-</details>
 
