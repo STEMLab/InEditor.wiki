@@ -9,13 +9,7 @@
    * [Modifiy and delete object](https://github.com/STEMLab/InEditor/wiki/2-4.-Modifiy-and-delete-object)
    * [Export](https://github.com/STEMLab/InEditor/wiki/2-5.-Export)
 </details>
-<details>
-  <summary>Case By Case</summary>
-  
-  * [Thick  vs Thin Model](https://github.com/STEMLab/InEditor/wiki/3-1.-Thick-vs-Thin-Model)
-  * [escalators/staires/elevators](https://github.com/STEMLab/InEditor/wiki)
-  * [multi-layer space model](https://github.com/STEMLab/InEditor/wiki)
-</details>
+▶ [Case By Case](https://github.com/STEMLab/InEditor/wiki/3.-Case-By-Case)
 <details>
   <summary>Example</summary>
   
