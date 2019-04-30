@@ -9,7 +9,7 @@
    * [Export](https://github.com/STEMLab/InEditor/wiki/2-5.-Export)
 3. [Case By Case](https://github.com/STEMLab/InEditor/wiki/3.-Case-by-Case)
    * Thick  vs Thin Model
-   * escalators/staires/elevators
+   * escalators/stairs/elevators
    * multi-layer space model
 
 
