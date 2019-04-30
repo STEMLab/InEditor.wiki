@@ -2,7 +2,7 @@
 
 1. [Introduction](https://github.com/STEMLab/InEditor/wiki/1.-Introduction)
 2. Basic Usage
-   * [Enviroment setting](https://github.com/STEMLab/InEditor/wiki/2-1.-Enviroment-Setting)
+   * [Environment setting](https://github.com/STEMLab/InEditor/wiki/2-1.-Enviroment-Setting)
    * [Basic Usage](https://github.com/STEMLab/InEditor/wiki/2-2.-Basic-UI)
    * [Create object](https://github.com/STEMLab/InEditor/wiki/2-3.-Create-object)
    * [Modify and Delete an object](https://github.com/STEMLab/InEditor/wiki/2-4.-Modifiy-and-delete-object)
