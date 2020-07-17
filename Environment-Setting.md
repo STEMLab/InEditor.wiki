@@ -5,7 +5,7 @@ In order for you to use InEditor sufficiently, you must install **InFactory** th
 
 ## [InEditor](https://github.com/STEMLab/InEditor.git)
 ### Prerequisites
-1. OS : Windows recommaned. The exe file based on the Windows([val3dity](https://github.com/tudelft3d/val3dity.git)) is used for simple geometry validation.
+1. OS : Windows recommended. The exe file based on the Windows([val3dity](https://github.com/tudelft3d/val3dity.git)) is used for simple geometry validation.
 2. Node.js : You need to install Node.js and set PATH
     * [link](https://nodejs.org/)
 
