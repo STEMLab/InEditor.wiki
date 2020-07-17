@@ -10,7 +10,7 @@ In order for you to use InEditor sufficiently, you must install **InFactory** th
     * [link](https://nodejs.org/)
 
 ### Installation
-1. Clone or Download this repository.
+1. Clone or Download InEditor repository.
     ```
     git clone https://github.com/STEMLab/InEditor.git
     ```
@@ -38,7 +38,7 @@ In order for you to use InEditor sufficiently, you must install **InFactory** th
     * <i>JAVA 8 is not working at the upper version.</i>
     * How to set JAVA_HOME : [link](https://docs.oracle.com/cd/E19182-01/820-7851/inst_cli_jdk_javahome_t/)
 ### Installation
-1. Clone or Download this repository.
+1. Clone or Download InFactory repository.
     * Download project : You can download zip file from https://github.com/STEMLab/InFactory
     * Clone
         ```
@@ -48,7 +48,7 @@ In order for you to use InEditor sufficiently, you must install **InFactory** th
     * If you install mavend and set PATH,
         ```
         mvn clean install
-            ```
+        ```
     * If not,
         ```
         ./mvnw clean install
@@ -76,21 +76,28 @@ If not you can use viewer by executing the compiled binary file.
 1. Prerequisites
    * Unity3D >= ^2018.3.0f2
       * [download link](https://unity3d.com/get-unity/download)
-2. Getting started
-   * Download project  : You can download zip file from https://github.com/STEMLab/InViewer-Desktop<br>
-     　　　　　　　　　or down using git  `git clone https://github.com/STEMLab/InViewer-Desktop.git`
-   * Run Unity3D -> Open this project
-   * (In unity3D) Open scene file (/Assets/Scenes/Main)
-   * Play "Menu -> Edit -> Play (Ctrl + P)"
+2. Installation
+    1. Clone or Download InViewer-Desktop repository.
+        * Download project : You can download zip file from https://github.com/STEMLab/InViewer-Desktop
+        * Clone
+            ```
+            git clone https://github.com/STEMLab/InViewer-Desktop.git
+            ```
+    2. Run Unity3D -> Open this project
+    3. (In unity3D) Open scene file (/Assets/Scenes/Main)
+    4. Play "Menu -> Edit -> Play (Ctrl + P)"
 
 
 ### Execute compiled binary
-1. Getting started
-   * Download project  : You can download zip file from https://github.com/STEMLab/InViewer-Desktop<br>
-     　　　　　　　　　or down using git  `git clone https://github.com/STEMLab/InViewer-Desktop.git`
-   * Goto [Source/Compiled] Folder
-   * Download all files and directories
-   * Run "InviewerDesktopGUI.exe"
+1. Installation
+    1. Clone or Download InViewer-Desktop repository.
+        * Download project : You can download zip file from https://github.com/STEMLab/InViewer-Desktop
+        * Clone
+            ```
+            git clone https://github.com/STEMLab/InViewer-Desktop.git
+            ```
+    2. Goto [Source/Compiled] Folder
+    3. Run "InviewerDesktopGUI.exe"
 
 
 
@@ -100,12 +107,21 @@ Web-based indoor GML viewer. It is useful for viewing simple data, but because i
 1. Prerequisites
    * Node.js
 2. Installing
-   * Download project  : You can download zip file from https://github.com/STEMLab/InViewer <br>
-     　　　　　　　　　or down using git  `git clone https://github.com/STEMLab/InViewer.git`
-   * Install module : Open command prompt on project folder<br>
-     　　　　　　　and install module by executing `npm install`
-   * Start InEditor : Start server by executing `npm start`<br>
-     　　　　　　　Launch a web browser and open the viewer(http://127.0.0.1:3000).
+    1. Clone or Download InViewer-Desktop repository.
+        * Download project : You can download zip file from https://github.com/STEMLab/InViewer
+        * Clone
+            ```
+            git clone https://github.com/STEMLab/InViewer.git
+            ```
+    2. Install NPM packages
+        ```
+        npm install
+           ```
+    3. Start server
+        ```
+        npm start
+        ```
+    4. Launch a web browser and open InViewer  `http://127.0.0.1:3000`
 
 <img src="https://user-images.githubusercontent.com/16831323/56890600-e29b5900-6ab4-11e9-8845-89ed6af5023d.png" title="2_1_3_InViewer"/>
 
