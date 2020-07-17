@@ -107,7 +107,7 @@ Web-based indoor GML viewer. It is useful for viewing simple data, but because i
 1. Prerequisites
    * Node.js
 2. Installing
-    1. Clone or Download InViewer-Desktop repository.
+    1. Clone or Download InViewer repository.
         * Download project : You can download zip file from https://github.com/STEMLab/InViewer
         * Clone
             ```
@@ -116,7 +116,7 @@ Web-based indoor GML viewer. It is useful for viewing simple data, but because i
     2. Install NPM packages
         ```
         npm install
-           ```
+        ```
     3. Start server
         ```
         npm start
