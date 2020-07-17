@@ -55,7 +55,7 @@ In order for you to use InEditor sufficiently, you must install **InFactory** th
         ./mvnw clean install
         ```
 3. Start API Server : Start server
-    * If you install mavend and set PATH,
+    * If you installed maven and set PATH,
         ```
         mvn jetty:run "-Djetty.port=9797"
         ```
