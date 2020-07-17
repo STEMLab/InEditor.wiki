@@ -1,5 +1,4 @@
-## User Guide
-0. [Home](https://github.com/STEMLab/InEditor/wiki/Home)
+## [User Guide](https://github.com/STEMLab/InEditor/wiki/Home)
 1. [Introduction](https://github.com/STEMLab/InEditor/wiki/Introduction)
 2. Basic Usage
     * [Environment setting](https://github.com/STEMLab/InEditor/wiki/Enviroment-Setting)
