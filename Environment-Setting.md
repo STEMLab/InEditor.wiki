@@ -36,6 +36,7 @@ In order for you to use InEditor sufficiently, you must install **InFactory** th
     * How to set MAVEN_HOME : [link for Window](https://www.mkyong.com/maven/how-to-install-maven-in-windows/) , [link for Linux](https://maven.apache.org/install.html)
 2. Java : JDK over 1.8 version. You need to install JDK and set JAVA_HOME & PATH. 
     * <i>JAVA 8 is not working at the upper version.</i>
+    * [link](https://www.oracle.com/kr/java/technologies/javase/javase-jdk8-downloads.html)
     * How to set JAVA_HOME : [link](https://docs.oracle.com/cd/E19182-01/820-7851/inst_cli_jdk_javahome_t/)
 ### Installation
 1. Clone or Download InFactory repository.
