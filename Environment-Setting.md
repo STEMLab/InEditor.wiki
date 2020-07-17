@@ -46,7 +46,7 @@ In order for you to use InEditor sufficiently, you must install **InFactory** th
         git clone https://github.com/STEMLab/InFactory.git
         ```
 2. Build Project : Open command prompt on project folder and build project
-    * If you install mavend and set PATH,
+    * If you install maven and set PATH,
         ```
         mvn clean install
         ```
