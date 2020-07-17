@@ -1,3 +1,17 @@
+<!-- PROJECT LOGO -->
+<br />
+<p align="center">
+  <a>
+    <img src="https://github.com/STEMLab/InEditor/blob/master/assets/readme/08_InEditor_thumbnail.png" alt="Logo" width="200" >
+  </a>
+
+  <h2 align="center">IndoorGML Editor ~ InEditor</h2>
+
+
+</p>
+
+<br />
+
 <br>
 
 1. [Introduction](https://github.com/STEMLab/InEditor/wiki/1.-Introduction)
