@@ -78,11 +78,25 @@ Some attributes are set automatically by InEditor and are not editable by the us
    　The `floor height` is the distance from the ground to the floor, and the `wall height` is the height of the wall of the floor, that is, the distance from the bottom of the floor to the ceiling. To define 3D geometry, InEditor simply extrudes 2D geometry that exists in InEditor. Therefore the z value of the coordinate value output to the IndoorGML file is greater than or equal to `floor height`, but it is less than or equal to `floor height` plus the `wall height`.
 
 <br>
-<br>
+   For example, Suppose that a floor plan like Figure A exists and arbitrary coordinates are set as shown in 
+Figure B. <br>
+
 <p align="center">
-   <img src="https://user-images.githubusercontent.com/16831323/87748001-c0176c00-c82f-11ea-8dcb-ff7d4aa95e43.png" width="90%" title="1_7_extrude_example">
+   <img src="https://user-images.githubusercontent.com/16831323/87754122-2bb50580-c83f-11ea-9e6f-7a9bb8f5225f.png" width="70%" title="1_7_1_extrude_example">
 </p>
-   　For example, Suppose that a floor plan like Figure A exists and arbitrary coordinates are set as shown in Figure B. Figure A is loaded into InEditor and used as the background of 1F, the floor properties of 1F can be set as shown in Figure C. After, you can create CellSapce(C1) like Figure C. Then, in the gml document created by this situation, the coordinates of each corner in C1 will set like Figure D.
+
+  Figure A is loaded into InEditor and used as the background of 1F, the floor properties of 1F can be set as shown in Figure C. After, you can create CellSapce(C1) like Figure C. 
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/16831323/87754205-599a4a00-c83f-11ea-9015-463c76bd8daf.png" width="70%" title="1_7_2_extrude_example">
+</p>
+
+  Then, in the gml document created by this situation, the coordinates of each corner in C1 will set like Figure D.
+
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/16831323/87754253-75055500-c83f-11ea-89bc-9eaa48bb3fe0.png" width="70%" title="1_7_extrude_example">
+</p>
+
 
 ## The orientation and relationship of geometry
   Through the definition of geometry in ISO19107, the normal of the surface must point outwards. A right-handed system is used, ie, when the ordering of the direction of rotation of the curled fingers of the right hand, then the thumb points towards the outside.<br>
